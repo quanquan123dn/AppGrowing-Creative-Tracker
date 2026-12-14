@@ -1,6 +1,6 @@
 ﻿{
     "anchor":  "Epic Stickman: Idle RPG War",
-    "generated":  "2026-12-13T08:04:07",
+    "generated":  "2026-12-14T08:02:10",
     "tldr":  [
 
              ],
@@ -23972,6 +23972,58 @@
                         "network":  "youtube",
                         "networkLabel":  "YouTube / AdMob",
                         "analysis":  "âš ï¸ Lá»—i khi gá»i API hÃ´m nay: The remote server returned an error: (504) Gateway Timeout.",
+                        "session_id":  "",
+                        "materials":  [
+
+                                      ],
+                        "competitors":  [
+
+                                        ]
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "network":  "meta",
+                        "networkLabel":  "Facebook / Meta",
+                        "analysis":  "âš ï¸ Lá»—i khi gá»i API hÃ´m nay: The remote server returned an error: (504) Gateway Timeout.",
+                        "session_id":  "",
+                        "materials":  [
+
+                                      ],
+                        "competitors":  [
+
+                                        ]
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "network":  "tiktok",
+                        "networkLabel":  "TikTok / Pangle",
+                        "analysis":  "âš ï¸ Lá»—i khi gá»i API hÃ´m nay: The remote server returned an error: (403) Forbidden.",
+                        "session_id":  "",
+                        "materials":  [
+
+                                      ],
+                        "competitors":  [
+
+                                        ]
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "network":  "unity",
+                        "networkLabel":  "Unity / AppLovin / IronSource",
+                        "analysis":  "âš ï¸ Lá»—i khi gá»i API hÃ´m nay: The remote server returned an error: (504) Gateway Timeout.",
+                        "session_id":  "",
+                        "materials":  [
+
+                                      ],
+                        "competitors":  [
+
+                                        ]
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "network":  "youtube",
+                        "networkLabel":  "YouTube / AdMob",
+                        "analysis":  "âš ï¸ Lá»—i khi gá»i API hÃ´m nay: The remote server returned an error: (403) Forbidden.",
                         "session_id":  "",
                         "materials":  [
 
